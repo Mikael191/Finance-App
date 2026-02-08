@@ -1,0 +1,54 @@
+﻿@import "tailwindcss";
+
+:root {
+  --background: 210 40% 99%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --border: 214 32% 91%;
+  --accent: 156 72% 38%;
+}
+
+.dark {
+  --background: 224 45% 9%;
+  --foreground: 210 40% 98%;
+  --card: 225 39% 13%;
+  --muted: 220 27% 20%;
+  --muted-foreground: 217 16% 70%;
+  --border: 220 21% 23%;
+  --accent: 156 70% 45%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: "Aptos", "Segoe UI", "Trebuchet MS", "Noto Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Bahnschrift", "Franklin Gothic Medium", "Verdana", sans-serif;
+}
+
+.bg-background {
+  background-color: hsl(var(--background));
+}
+
+.text-foreground {
+  color: hsl(var(--foreground));
+}
+
+.card-surface {
+  background-color: hsl(var(--card));
+}
+
+.text-muted {
+  color: hsl(var(--muted-foreground));
+}

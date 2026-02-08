@@ -1,0 +1,22 @@
+const env = process.env as Record<string, string | undefined>;
+
+env.NODE_ENV = env.NODE_ENV ?? "test";
+env.APP_URL = env.APP_URL ?? "http://localhost:3000";
+env.DATABASE_URL =
+  env.DATABASE_URL ?? "postgresql://postgres:postgres@localhost:5432/personal_finance?schema=public";
+env.DIRECT_URL = env.DIRECT_URL ?? env.DATABASE_URL;
+env.NEXTAUTH_URL = env.NEXTAUTH_URL ?? "http://localhost:3000";
+env.NEXTAUTH_SECRET = env.NEXTAUTH_SECRET ?? "test-nextauth-secret-key-123456";
+env.APP_ENCRYPTION_KEY = env.APP_ENCRYPTION_KEY ?? "test-encryption-key-12345678901234567890";
+env.REDIS_URL = env.REDIS_URL ?? "redis://localhost:6379";
+env.EMAIL_FROM = env.EMAIL_FROM ?? "finance@test.com";
+env.STORAGE_DRIVER = env.STORAGE_DRIVER ?? "local";
+env.S3_REGION = env.S3_REGION ?? "us-east-1";
+env.S3_BUCKET = env.S3_BUCKET ?? "test-bucket";
+env.S3_FORCE_PATH_STYLE = env.S3_FORCE_PATH_STYLE ?? "true";
+env.RATE_LIMIT_WINDOW_SECONDS = env.RATE_LIMIT_WINDOW_SECONDS ?? "60";
+env.RATE_LIMIT_MAX_REQUESTS = env.RATE_LIMIT_MAX_REQUESTS ?? "120";
+env.LOG_LEVEL = env.LOG_LEVEL ?? "error";
+env.WORKER_CONCURRENCY = env.WORKER_CONCURRENCY ?? "1";
+env.WORKER_RUN_ONCE_MS = env.WORKER_RUN_ONCE_MS ?? "5000";
+env.PORT = env.PORT ?? "3000";
